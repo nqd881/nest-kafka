@@ -1,0 +1,45 @@
+{
+  "name": "@nqd881/nest-kafka",
+  "version": "1.0.0",
+  "description": "NestJS Kafka module with typed providers for consumer, producer, admin, and logger",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && npx tsc"
+  },
+  "keywords": [
+    "nestjs",
+    "kafka",
+    "kafkajs",
+    "microservices",
+    "typescript",
+    "nestjs-kafka",
+    "nest-kafka"
+  ],
+  "author": "nqd881",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nqd881/nest-kafka.git"
+  },
+  "homepage": "https://github.com/nqd881/nest-kafka",
+  "bugs": {
+    "url": "https://github.com/nqd881/nest-kafka/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^11.1.16",
+    "kafkajs": "^2.2.4"
+  }
+}
